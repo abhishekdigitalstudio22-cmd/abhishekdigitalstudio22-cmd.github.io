@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abhishek Sarkar</title>
+<meta name="description" content="Abhishek Sarkar — personal music and creative website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#050505;color:#f5f5f5;font-family:Inter,Arial,sans-serif}
+:root{--accent:#ff2028;--muted:#9b9b9b;--line:#252525;--panel:#0d0d0d}
+a{text-decoration:none;color:inherit}.wrap{width:min(1180px,calc(100% - 32px));margin:auto}
+nav{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
+.brand{font-size:28px;font-weight:900;font-style:italic;color:var(--accent);letter-spacing:-2px}.links{display:flex;gap:28px;font-size:13px;font-weight:700}.links a{color:#ddd}.links a:hover{color:var(--accent)}
+.menu{display:none;background:none;border:0;color:#fff;font-size:25px}
+.hero{min-height:calc(100vh - 76px);position:relative;overflow:hidden;display:flex;align-items:center;padding:70px 0}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 70% 40%,#242424 0,#0d0d0d 22%,transparent 50%),linear-gradient(110deg,#080808,#050505 55%,#111 100%);opacity:.95}
+.hero:after{content:"";position:absolute;width:560px;height:560px;border-radius:50%;border:1px solid #222;right:-180px;top:8%;box-shadow:0 0 100px #111}
+.hero-content{position:relative;z-index:2;max-width:760px}.eyebrow{color:var(--accent);font-size:12px;letter-spacing:4px;font-weight:800;margin-bottom:18px}
+h1{font-size:clamp(58px,10vw,125px);line-height:.82;letter-spacing:-7px;margin:0;text-transform:uppercase;font-weight:900}h1 span{color:var(--accent);display:block}
+.tag{letter-spacing:6px;color:#b8b8b8;font-size:12px;margin:27px 0 32px}
+.buttons{display:flex;gap:12px;flex-wrap:wrap}.btn{border:1px solid #3a3a3a;border-radius:8px;padding:15px 22px;font-size:13px;font-weight:800}.btn.red{background:var(--accent);border-color:var(--accent);color:#fff}.btn:hover{transform:translateY(-2px)}
+.social{position:absolute;right:25px;top:50%;transform:translateY(-50%);z-index:3;display:flex;flex-direction:column;gap:10px}.social a{width:45px;height:45px;border:1px solid #333;border-radius:8px;display:grid;place-items:center;font-size:15px}.social a:hover{border-color:var(--accent);color:var(--accent)}
+.music{border:1px solid var(--line);background:linear-gradient(90deg,#101010,#0a0a0a);border-radius:15px;padding:20px;position:relative;z-index:4;margin-top:-50px;box-shadow:0 15px 60px #000}
+.music-grid{display:grid;grid-template-columns:80px 1fr auto;gap:20px;align-items:center}.cover{width:80px;height:80px;border-radius:9px;background:linear-gradient(135deg,#292929,#111);display:grid;place-items:center;font-size:28px;font-weight:900;color:var(--accent)}
+.music small{color:var(--accent);font-weight:800;letter-spacing:1px}.music h3{margin:5px 0}.music p{margin:0;color:#888;font-size:13px}.play{border:1px solid var(--accent);background:transparent;color:#fff;border-radius:50%;width:58px;height:58px;font-size:20px;cursor:pointer}.play:hover{background:var(--accent)}
+.section{padding:100px 0}.kicker{color:var(--accent);font-size:11px;letter-spacing:3px;font-weight:800}h2{font-size:clamp(38px,6vw,70px);line-height:.95;letter-spacing:-4px;margin:10px 0 25px}p{color:#9a9a9a;line-height:1.7}
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:28px;min-height:190px}.card b{font-size:30px;color:var(--accent)}.card h3{margin:20px 0 7px}.card p{font-size:13px}
+.contact{border:1px solid var(--line);border-radius:18px;text-align:center;padding:65px 25px;background:#0c0c0c}.contact h2{max-width:700px;margin:10px auto 25px}
+footer{border-top:1px solid var(--line);padding:25px 0;color:#666;font-size:12px;display:flex;justify-content:space-between}
+#yt{position:fixed;width:1px;height:1px;left:-20px;bottom:-20px;opacity:.01;pointer-events:none}
+@media(max-width:760px){.wrap{width:calc(100% - 24px)}nav{height:65px}.links{display:none}.menu{display:block}.hero{min-height:calc(100vh - 65px);padding:55px 0 95px}.hero:after{width:300px;height:300px;right:-150px}.social{display:none}h1{letter-spacing:-4px}.tag{letter-spacing:3px}.music{margin-top:-65px}.music-grid{grid-template-columns:60px 1fr auto;gap:12px}.cover{width:60px;height:60px;font-size:20px}.play{width:48px;height:48px}.section{padding:75px 0}.about,.cards{grid-template-columns:1fr}.card{min-height:160px}footer{display:block}footer div+div{margin-top:8px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#">AS.</a>
+<div class="links"><a href="#home">HOME</a><a href="#about">ABOUT</a><a href="#music">MUSIC</a><a href="#contact">CONTACT</a></div>
+<button class="menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+</nav></div></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap">
+<div class="hero-content">
+<div class="eyebrow">WELCOME TO MY WORLD</div>
+<h1 id="name">ABHISHEK <span>SARKAR</span></h1>
+<div class="tag" id="tagline">DREAMER • CREATOR • BELIEVER</div>
+<div class="buttons"><a class="btn red" href="#music">ENTER SITE ▶</a><a class="btn" href="#about">ABOUT ME →</a></div>
+</div>
+<div class="social" id="social"></div>
+</div></section>
+
+<section class="wrap music" id="music">
+<div class="music-grid"><div class="cover">AS</div><div><small>NOW PLAYING</small><h3 id="songTitle">My Song</h3><p id="songArtist">Abhishek Sarkar</p></div><button class="play" id="playBtn" aria-label="Play song">▶</button></div>
+</section>
+
+<section class="section" id="about"><div class="wrap about">
+<div><div class="kicker">ABOUT ME</div><h2>I CREATE MY OWN <span style="color:var(--accent)">REALITY.</span></h2><p id="bio">Welcome to my world. This section is fully customizable — add your own introduction, work, interests, or anything you want visitors to know about you.</p><a class="btn" href="#contact">READ MORE →</a></div>
+<div class="cards"><div class="card"><b>♪</b><h3>MUSIC</h3><p>My playlist & favorite sounds.</p></div><div class="card"><b>◎</b><h3>GALLERY</h3><p>Photos, memories and moments.</p></div><div class="card"><b>↗</b><h3>SOCIAL</h3><p>Find me across the internet.</p></div></div>
+</div></section>
+
+<section class="section" id="contact"><div class="wrap"><div class="contact"><div class="kicker">LET'S CONNECT</div><h2>FOLLOW MY JOURNEY.</h2><a id="instaButton" class="btn red" href="#" target="_blank">INSTAGRAM →</a></div></div></section>
+</main>
+
+<footer><div class="wrap" style="display:flex;justify-content:space-between;width:100%"><div>© <span id="year"></span> Abhishek Sarkar</div><div>Desktop + Mobile Responsive</div></div></footer>
+<div id="yt"></div>
+<script src="config.js"></script>
+<script>
+const c=window.SITE_CONFIG;
+document.title=c.name;
+document.getElementById('name').innerHTML=c.name.replace(' ',' <span>')+'</span>';
+document.getElementById('tagline').textContent=c.tagline;
+document.getElementById('bio').textContent=c.bio;
+document.getElementById('songTitle').textContent=c.song.title;
+document.getElementById('songArtist').textContent=c.song.artist;
+document.getElementById('instaButton').href=c.social.instagram;
+document.getElementById('year').textContent=new Date().getFullYear();
+const social=document.getElementById('social');
+Object.entries(c.social).forEach(([key,url])=>{if(url&&url!=='#'){let a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';a.textContent=({instagram:'◎',youtube:'▶',whatsapp:'☏',facebook:'f',email:'✉'}[key]||'↗');social.appendChild(a)}});
+
+let player,ready=false,playing=false;
+function onYouTubeIframeAPIReady(){player=new YT.Player('yt',{height:'1',width:'1',videoId:c.song.youtubeId,playerVars:{autoplay:0,controls:0,loop:1,playlist:c.song.youtubeId,playsinline:1},events:{onReady:()=>ready=true}})}
+const api=document.createElement('script');api.src='https://www.youtube.com/iframe_api';document.head.appendChild(api);
+document.getElementById('playBtn').onclick=()=>{if(!ready)return;if(playing){player.pauseVideo();document.getElementById('playBtn').textContent='▶'}else{player.playVideo();document.getElementById('playBtn').textContent='Ⅱ'}playing=!playing};
+</script>
+</body></html>
